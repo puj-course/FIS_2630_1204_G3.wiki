@@ -8,6 +8,7 @@ En esta Wiki encontrarás la documentación general del proyecto, su arquitectur
 
 ## Navegación rápida
 
+- [[Quiénes Somos]]
 - [[Arquitectura y Diseño]]
 - [[Base de Datos]]
 - [[Componentes y Tecnologías]]
