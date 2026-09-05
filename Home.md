@@ -20,4 +20,4 @@ En esta Wiki encontrarás la documentación general del proyecto, su arquitectur
 
 ## Estado actual
 
-El proyecto se encuentra actualmente en desarrollo.S
+El proyecto se encuentra actualmente en desarrollo
