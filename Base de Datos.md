@@ -18,7 +18,7 @@ La base de datos está compuesta por 9 tablas:
 
 ## Diagrama Entidad-Relación
 
-![Diagrama ER de WiseTrip](./Diagrama-ER-WiseTrip.svg)
+![Diagrama ER de WiseTrip](https://raw.githubusercontent.com/wiki/puj-course/FIS_2630_1204_G3/Diagrama-ER-WiseTrip.svg)
 
 ## Supuestos adoptados por el equipo
 
