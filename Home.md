@@ -1,1 +1,22 @@
-Welcome to the FIS_2630_1204_G3 wiki!
+# Bienvenido a WiseTrip
+
+Bienvenido a la Wiki de **WiseTrip**, una plataforma web de planificación personalizada de viajes que permite a los usuarios organizar sus viajes de acuerdo con su presupuesto, fechas e intereses.
+
+En esta Wiki encontrarás la documentación general del proyecto, su arquitectura, tecnologías, requerimientos, avances y organización del equipo.
+
+---
+
+## Navegación rápida
+
+- [[Arquitectura y Diseño]]
+- [[Base de Datos]]
+- [[Componentes y Tecnologías]]
+- [[Diagramas del Sistema]]
+- [[Gestión de Requerimientos]]
+- [[Métricas de Calidad]]
+
+---
+
+## Estado actual
+
+El proyecto se encuentra actualmente en desarrollo.S
