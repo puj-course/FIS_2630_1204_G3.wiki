@@ -1,4 +1,4 @@
-# Bienvenido a WiseTrip
+# ✈️ Bienvenido a WiseTrip
 
 ![Avión volando](https://raw.githubusercontent.com/wiki/puj-course/FIS_2630_1204_G3/avion-animado.svg)
 
@@ -8,15 +8,17 @@ En esta Wiki encontrarás la documentación general del proyecto, su arquitectur
 
 ---
 
-## Navegación rápida
+##  🧭 Navegación rápida
 
-- [[Quiénes Somos]]
-- [[Arquitectura y Diseño]]
-- [[Base de Datos]]
-- [[Componentes y Tecnologías]]
-- [[Diagramas del Sistema]]
-- [[Gestión de Requerimientos]]
-- [[Métricas de Calidad]]
+| Sección | Descripción |
+|---|---|
+| [[Quiénes Somos]] | Visión, objetivo, equipo y propuesta de valor |
+| [[Arquitectura y Diseño]] | Estructura general del sistema |
+| [[Base de Datos]] | Modelo de datos, diagrama ER y reglas de negocio |
+| [[Componentes y Tecnologías]] | Stack tecnológico usado en el proyecto |
+| [[Diagramas del Sistema]] | Casos de uso, clases y flujo |
+| [[Gestión de Requerimientos]] | Requerimientos funcionales y no funcionales |
+| [[Métricas de Calidad]] | Cobertura, análisis estático y control de calidad |
 
 ---
 
