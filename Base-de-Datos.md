@@ -1,4 +1,4 @@
-$ # Base de Datos de WiseTrip
+# Base de Datos de WiseTrip
 
 Se encuentra la estructura de la base de datos de WiseTrip. El modelo está diseñado en PostgreSQL y centraliza toda la información necesaria para planificar viajes: usuarios, viajes, preferencias, itinerarios, gastos, reservas y notificaciones.
 
