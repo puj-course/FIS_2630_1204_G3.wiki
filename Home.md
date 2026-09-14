@@ -1,4 +1,5 @@
-# ✈️ Bienvenido a WiseTrip
+# <img width="80" height="80" alt="Logo WiseTrip" src="https://github.com/user-attachments/assets/9bd591ef-def9-4e4c-94c0-17f2ad74201d" /> Bienvenido a WiseTrip
+✈️ Bienvenido a WiseTrip
 
 ![Avión volando](https://raw.githubusercontent.com/wiki/puj-course/FIS_2630_1204_G3/avion-animado.svg)
 
